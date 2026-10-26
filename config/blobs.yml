@@ -10,10 +10,10 @@ python-3.10/setuptools-67.7.2.tar.gz:
   size: 2491608
   object_id: 7ceac4d4-ea3b-4f5b-54a5-978ba76a8e5e
   sha: sha256:f104fa03692a2602fa0fec6c6a9e63b6c8a968de13e17c026957dd1f53d80990
-python-3.11/Python-3.11.17.tgz:
-  size: 26607139
-  object_id: b4149ddc-638b-410b-6bc8-5ea7d7ce47d5
-  sha: sha256:53cdee63ac4bf12387b7b33a53d3b1f8f4941cad73807a7b4fe91bb001ef004a
+python-3.11/Python-3.11.18.tgz:
+  size: 26617062
+  object_id: 36169e0f-6e3a-4e84-777f-1519d3ee3ebf
+  sha: sha256:5f62711b12470fd435f83f1451c1b1ef4a179aebc715c716874b0967567d814e
 python-3.11/setuptools-67.7.2.tar.gz:
   size: 2491608
   object_id: 7ceac4d4-ea3b-4f5b-54a5-978ba76a8e5e
