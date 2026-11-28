@@ -18,7 +18,11 @@ fi
 
 echo "Installing libffi..."
 pushd libffi-3.4.4
-  ./configure --prefix="${BOSH_INSTALL_TARGET}"/extensions
+  # libffi 3.4.4 calls open_temp_exec_file without a prototype; GCC 14+
+  # (ubuntu-resolute has 15) makes that an error. Keep it a warning, as
+  # GCC 13 on noble does.
+  ./configure --prefix="${BOSH_INSTALL_TARGET}"/extensions \
+    CFLAGS="-g -O2 -Wno-error=implicit-function-declaration"
   make
   make install
 popd
